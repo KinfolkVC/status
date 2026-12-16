@@ -16,7 +16,7 @@
     "timeMonth": 152,
     "timeYear": 289,
     "dailyMinutesDown": {
-      "2026-12-16": 1116,
+      "2026-12-16": 1124,
       "2026-12-15": 1440,
       "2026-12-14": 1440,
       "2026-12-13": 1440,
@@ -388,21 +388,21 @@
     "url": "https://onyx.kinfolk.vc",
     "icon": "https://onyx.kinfolk.vc/favicon.ico",
     "slug": "kinfolk-onyx-user",
-    "status": "down",
+    "status": "up",
     "uptime": "99.98%",
-    "uptimeDay": "99.99%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "99.45%",
+    "uptimeWeek": "99.92%",
+    "uptimeMonth": "99.98%",
     "uptimeYear": "99.98%",
-    "time": 482,
-    "timeDay": 1616,
-    "timeWeek": 684,
-    "timeMonth": 402,
-    "timeYear": 528,
+    "time": 481,
+    "timeDay": 1201,
+    "timeWeek": 649,
+    "timeMonth": 401,
+    "timeYear": 527,
     "dailyMinutesDown": {
       "2026-03-11": 40,
       "2026-05-19": 67,
-      "2026-12-16": 0
+      "2026-12-16": 8
     }
   },
   {
